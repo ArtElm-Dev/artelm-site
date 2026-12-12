@@ -1,0 +1,477 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<script>
+  /* ===== SHOW_FIRST_SHOP: the one switch for the founder's first shop. =====
+     true  = the page names AntarmadaArtPrints, links antarmada.com and its Etsy shop,
+             shows its dated Etsy figures, and the JSON-LD gives the founder that affiliation.
+     false = the page says only "a first Etsy canvas shop, open since 2023": no name,
+             no links, no figures, and the JSON-LD drops the affiliation.
+     Note: false hides it in the browser (and for crawlers that run JavaScript). For the raw
+     HTML and llms.txt, also delete the blocks marked FIRST-SHOP (see README.md). */
+  const SHOW_FIRST_SHOP = true;
+</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'unsafe-inline'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Artelm · Premium Nature-Inspired Canvas Wall Art for US Homes</title>
+<meta name="description" content="Premium canvas wall art inspired by nature, for US homes. Printed to order in the USA on museum grade canvas, floating frame or stretched. Free US delivery. Shop on Etsy.">
+<link rel="canonical" href="https://artelm.com/">
+<meta name="theme-color" content="#1F3A2E">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="preload" href="/assets/fonts/cormorant-garamond-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/cormorant-garamond-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/site.css">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Artelm">
+<meta property="og:url" content="https://artelm.com/">
+<meta property="og:title" content="Artelm · Premium canvas wall art inspired by nature">
+<meta property="og:description" content="Nature-inspired canvas wall art for US homes, printed to order in the USA on museum grade canvas. Floating frame or stretched. Free US delivery.">
+<meta property="og:image" content="https://artelm.com/assets/img/og-artelm-1200x630.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Artelm elm tree mark and wordmark over a painted meadow at dusk, with the line Premium canvas wall art inspired by nature">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Artelm · Premium canvas wall art inspired by nature">
+<meta name="twitter:description" content="Nature-inspired canvas wall art for US homes, printed to order in the USA on museum grade canvas. Floating frame or stretched. Free US delivery.">
+<meta name="twitter:image" content="https://artelm.com/assets/img/og-artelm-1200x630.jpg">
+<meta name="twitter:image:alt" content="Artelm elm tree mark and wordmark over a painted meadow at dusk, with the line Premium canvas wall art inspired by nature">
+
+<script type="application/ld+json" id="org-jsonld">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://artelm.com/#organization",
+      "name": "Artelm",
+      "url": "https://artelm.com/",
+      "logo": {"@type": "ImageObject", "url": "https://artelm.com/assets/img/mark-green-600.png", "width": 600, "height": 600},
+      "description": "Premium, nature-inspired canvas wall art for US homes, printed to order in the USA on museum grade canvas, in a floating frame or as stretched canvas, sold through the ArtElmStudio shop on Etsy.",
+      "foundingDate": "2026",
+      "founder": {
+        "@type": "Person",
+        "@id": "https://artelm.com/#founder",
+        "name": "AK",
+        "affiliation": {
+          "@type": "Organization",
+          "name": "AntarmadaArtPrints",
+          "url": "https://www.etsy.com/shop/AntarmadaArtPrints",
+          "sameAs": ["https://antarmada.com/"]
+        }
+      },
+      "sameAs": ["https://www.etsy.com/shop/ArtElmStudio"],
+      "areaServed": {"@type": "Country", "name": "United States"},
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "customer service",
+        "email": "hello@artelm.com",
+        "areaServed": "US",
+        "availableLanguage": "en"
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://artelm.com/#website",
+      "name": "Artelm",
+      "url": "https://artelm.com/",
+      "inLanguage": "en",
+      "publisher": {"@id": "https://artelm.com/#organization"}
+    },
+    {
+      "@type": "ItemList",
+      "@id": "https://artelm.com/#featured",
+      "name": "Featured Artelm canvas pieces",
+      "numberOfItems": 8,
+      "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "Snowy Mountain", "url": "https://www.etsy.com/shop/ArtElmStudio"},
+        {"@type": "ListItem", "position": 2, "name": "Wildflower Field", "url": "https://www.etsy.com/shop/ArtElmStudio"},
+        {"@type": "ListItem", "position": 3, "name": "Pine Forest", "url": "https://www.etsy.com/shop/ArtElmStudio"},
+        {"@type": "ListItem", "position": 4, "name": "Beach Dunes", "url": "https://www.etsy.com/shop/ArtElmStudio"},
+        {"@type": "ListItem", "position": 5, "name": "White Egret", "url": "https://www.etsy.com/shop/ArtElmStudio"},
+        {"@type": "ListItem", "position": 6, "name": "Poppy Field", "url": "https://www.etsy.com/shop/ArtElmStudio"},
+        {"@type": "ListItem", "position": 7, "name": "Vintage Floral", "url": "https://www.etsy.com/shop/ArtElmStudio"},
+        {"@type": "ListItem", "position": 8, "name": "Red Barn", "url": "https://www.etsy.com/shop/ArtElmStudio"}
+      ]
+    }
+  ]
+}
+</script>
+<script type="application/ld+json" id="faq-jsonld">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {"@type": "Question", "name": "What is Artelm?", "acceptedAnswer": {"@type": "Answer", "text": "Artelm is a premium canvas wall art brand of calm, nature-inspired scenes for US homes, launched in 2026 and sold through the ArtElmStudio shop on Etsy. Each piece is printed to order on museum grade canvas in the USA and delivered free to US addresses."}},
+    {"@type": "Question", "name": "Who is behind Artelm?", "acceptedAnswer": {"@type": "Answer", "text": "Artelm is the second canvas studio from its founder, AK, who has sold canvas wall art on Etsy since 2023. The first shop is AntarmadaArtPrints, with the website antarmada.com; as of November 2026 it had over 8,400 sales, a 4.8-star average from about 1,800 reviews, and Etsy Star Seller status. Artelm carries the same made-to-order process and print quality standards into an edited line: nature only, for US homes only."}},
+    {"@type": "Question", "name": "What exactly will I receive, and what makes it premium?", "acceptedAnswer": {"@type": "Answer", "text": "You receive a museum grade canvas print of our own design, made to order in the USA and ready to hang. It is printed with archival inks on thick, premium archival canvas over solid wood stretcher bars. You choose the finish: a stretched canvas, or a canvas set in a solid wood floating frame. Nothing is printed until you order, so your piece is made for you."}},
+    {"@type": "Question", "name": "What is the difference between stretched and floating frame canvas?", "acceptedAnswer": {"@type": "Answer", "text": "A stretched canvas is the canvas alone, wrapped around solid wood bars, with no frame. It comes in two depths: 0.75 inch slim, which sits close to the wall, and 1.5 inch deep gallery edge, which has more presence. A floating frame canvas sits inside a solid wood frame with a small gap around it, so the art appears to float. Frame colors are Black, Walnut, Natural Oak, Gold, Espresso, White and Silver."}},
+    {"@type": "Question", "name": "Which size should I choose?", "acceptedAnswer": {"@type": "Answer", "text": "Choose art about two-thirds the width of the sofa, bed or console below it: for example, a 72 inch sofa suits a piece about 48 inches wide. Measure your wall before you order and check the exact dimensions in the listing. If you are unsure, message us the width of your wall and furniture, and we will suggest a size."}},
+    {"@type": "Question", "name": "Does it arrive ready to hang?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, each piece arrives ready to hang, as a stretched canvas or in a floating frame. Use a nail or picture hook rated for the weight of the piece and suited to your wall."}},
+    {"@type": "Question", "name": "How long does delivery take, and what does it cost?", "acceptedAnswer": {"@type": "Answer", "text": "Delivery is free within the United States for every size and finish, and it usually takes 3 to 6 business days after the piece ships. Each piece is made to order first, which usually takes 3 to 5 business days. We ship to US addresses only, from within the US, so there are no tariffs or import fees. Tracking reaches you through Etsy as soon as it ships. These are estimates, not guarantees, so if you need your piece by a certain date, message us before you order."}},
+    {"@type": "Question", "name": "What if my order arrives damaged?", "acceptedAnswer": {"@type": "Answer", "text": "If your order arrives damaged, defective or wrong, we replace it free of charge. Message us on Etsy within 14 days of delivery with photos of the problem, the whole piece and the box, and please keep the box and packing until it is resolved. As soon as we have your photos, we arrange your replacement and keep you updated."}},
+    {"@type": "Question", "name": "Can I cancel, return or exchange my order?", "acceptedAnswer": {"@type": "Answer", "text": "You can cancel within 12 hours of purchase, but because each piece is made to order for you, we cannot accept returns or exchanges. To cancel, send us a message on Etsy or a cancellation request in that time; after 12 hours your piece goes into production, so it cannot be cancelled. If you are unsure about a size, frame color or depth, message us before you order and we will help you choose. If your piece arrives damaged, defective or wrong, we replace it free of charge."}},
+    {"@type": "Question", "name": "Do you make custom sizes or custom orders?", "acceptedAnswer": {"@type": "Answer", "text": "Custom sizes and orders start with a message on Etsy: tell us the size, finish or piece you have in mind. It helps to include your wall width, the furniture below it and the room. We will tell you what is possible in canvas, confirm the details and price with you, and explain how to order it. Nothing is made until you have agreed."}},
+    {"@type": "Question", "name": "Will the colors match my screen, and how do I care for it?", "acceptedAnswer": {"@type": "Answer", "text": "Colors will be very close, but not always identical. Every screen shows color a little differently, and the light in your room changes how any art looks. If an exact shade matters, message us before you order. To care for your canvas, dust it gently with a soft, dry cloth. Do not use water or sprays on the surface, and hang it out of strong direct sunlight and away from heat vents and damp rooms."}},
+    {"@type": "Question", "name": "Is this a hand-painted original?", "acceptedAnswer": {"@type": "Answer", "text": "No, each piece is a print of a design we created for Artelm, not a hand-painted original. It is printed to order on museum grade canvas with archival inks, which gives it the depth and texture of canvas art. Our design process may include AI-assisted tools alongside our own design work. We say this plainly so you know exactly what you are buying."}},
+    {"@type": "Question", "name": "Where can I buy Artelm?", "acceptedAnswer": {"@type": "Answer", "text": "Artelm pieces are sold through the ArtElmStudio shop on Etsy, where each listing shows its sizes, finishes and prices. Questions are welcome through Etsy Messages or by email to hello@artelm.com."}}
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap wide">
+    <a class="brand" href="/" aria-label="Artelm, home">
+      <img src="/assets/img/mark-green-96.png" width="40" height="40" alt="">
+      <span class="wordmark">ARTELM</span>
+    </a>
+    <nav class="nav" aria-label="On this page">
+      <a href="#glance">At a glance</a>
+      <a href="#maker">The maker</a>
+      <a href="#collection">Collection</a>
+      <a href="#faq">Questions</a>
+    </nav>
+    <a class="btn btn-sm" href="https://www.etsy.com/shop/ArtElmStudio" target="_blank" rel="noopener">Shop on Etsy</a>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap wide">
+      <div class="hero-copy">
+        <span class="eyebrow">Calm nature, on canvas</span>
+        <h1 id="hero-title">Premium canvas wall art inspired by nature, for US homes</h1>
+        <p class="lede">Calm landscapes, panoramics, coast, florals and farmhouse scenes, printed to order on museum grade canvas. Choose a floating frame or stretched canvas, ready to hang and delivered free in the United States.</p>
+        <a class="btn btn-lg" href="https://www.etsy.com/shop/ArtElmStudio" target="_blank" rel="noopener">Shop Artelm on Etsy</a>
+        <ul class="hero-facts">
+          <li>Free delivery to US addresses</li>
+          <li>From a maker selling canvas on Etsy since 2023</li>
+        </ul>
+      </div>
+      <figure class="hero-media">
+        <picture>
+          <source type="image/webp" srcset="/assets/img/hero-moody-river-640.webp 640w, /assets/img/hero-moody-river-960.webp 960w, /assets/img/hero-moody-river-1400.webp 1400w, /assets/img/hero-moody-river-1800.webp 1800w" sizes="(min-width: 1440px) 800px, (min-width: 960px) 56vw, 100vw">
+          <img src="/assets/img/hero-moody-river-960.jpg" srcset="/assets/img/hero-moody-river-640.jpg 640w, /assets/img/hero-moody-river-960.jpg 960w, /assets/img/hero-moody-river-1400.jpg 1400w, /assets/img/hero-moody-river-1800.jpg 1800w" sizes="(min-width: 1440px) 800px, (min-width: 960px) 56vw, 100vw" width="1800" height="1350" fetchpriority="high" decoding="async" alt="Moody River panoramic canvas in a walnut floating frame: a misty river at dusk between dark wooded banks, hung on a sage green wall above a tan leather sofa with cream pillows.">
+        </picture>
+        <figcaption>Moody River, a 3:1 panoramic in a walnut floating frame.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <div class="trustbar" role="note" aria-label="Artelm in brief">
+    <ul class="wrap wide">
+      <li>Printed in the USA</li>
+      <li>Free US delivery</li>
+      <li>Made to order</li>
+      <li>Maker on Etsy since 2023</li>
+    </ul>
+  </div>
+
+  <section class="glance" id="glance" aria-labelledby="glance-title">
+    <div class="wrap">
+      <div class="glance-head">
+        <span class="eyebrow">The short answer</span>
+        <h2 id="glance-title">Artelm at a glance</h2>
+        <hr class="rule">
+      </div>
+      <dl class="glance-list">
+        <div><dt>What it is</dt><dd>Premium canvas wall art of calm, nature-inspired scenes, sold through the ArtElmStudio shop on Etsy.</dd></div>
+        <div><dt>Who it is for</dt><dd>US homes: the walls above the bed, above the sofa, in the dining room and by the entry.</dd></div>
+        <div><dt>Materials</dt><dd>Museum grade canvas printed with archival inks, on solid wood stretcher bars. A print of Artelm’s own design, not a hand-painted original.</dd></div>
+        <div><dt>Finishes</dt><dd>Floating frame canvas in Black, Walnut, Natural Oak, Gold, Espresso, White or Silver; or stretched canvas, 0.75 inch slim or 1.5 inch deep.</dd></div>
+        <div><dt>Shapes</dt><dd>Vertical and horizontal singles, and long 3:1 and 2:1 panoramics.</dd></div>
+        <div><dt>Made</dt><dd>To order and printed in the USA, usually in 3 to 5 business days.</dd></div>
+        <div><dt>Delivery</dt><dd>Free, to US addresses only, usually 3 to 6 business days after it ships.</dd></div>
+        <div><dt>Founded</dt><dd>2026, by AK, who has sold canvas wall art on Etsy since 2023.</dd></div>
+        <div><dt>Contact</dt><dd>Etsy Messages, or <a href="mailto:hello@artelm.com">hello@artelm.com</a>.</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="about" id="about" aria-labelledby="about-title">
+    <div class="wrap">
+      <div>
+        <span class="eyebrow">Who we are</span>
+        <h2 id="about-title">Art, and the quiet of the outdoors brought inside</h2>
+        <hr class="rule">
+        <blockquote><p>Artelm is said “Art Elm.” An elm is a tree, and nature is what our art is about.</p></blockquote>
+      </div>
+      <div class="measure">
+        <p>Artelm makes museum grade premium canvas prints of calm nature, ready to hang. Each piece comes in one of two finishes: a floating frame canvas, or a stretched canvas that hangs on its own. Both arrive finished for the wall. We choose each piece for the walls people actually live with: above the bed, above the sofa, in the dining room, by the entry.</p>
+        <p>The collection is small and edited on purpose. We would rather offer fewer pieces, each one considered, than thousands of listings.</p>
+        <p>Here is plainly what you get. Every design is our own, and our process may include AI-assisted tools alongside our own design work. Each piece is a print of our design, not a hand-painted original, printed with archival inks on premium canvas. Nothing is made until you order it, and we want the photos and sizes in each listing to match what arrives at your door.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="maker" id="maker" aria-labelledby="maker-title">
+    <div class="wrap">
+      <div class="maker-head">
+        <span class="eyebrow">The maker</span>
+        <h2 id="maker-title">Experience behind Artelm</h2>
+        <hr class="rule">
+      </div>
+      <div class="maker-body">
+        <p class="maker-lead">Artelm launched in 2026. It is the second canvas studio from its founder, AK.</p>
+        <!-- FIRST-SHOP:START (delete to remove the first shop from the raw HTML) -->
+        <p data-first-shop>AK has sold canvas wall art on Etsy since 2023 through the first shop, AntarmadaArtPrints, whose website is antarmada.com.</p>
+        <ul class="maker-stats" data-first-shop aria-label="AntarmadaArtPrints on Etsy, as of November 2026">
+          <li><span class="stat">Over 8,400</span><span class="stat-label">sales on Etsy</span></li>
+          <li><span class="stat">4.8 stars</span><span class="stat-label">average from about 1,800 reviews</span></li>
+          <li><span class="stat">Star Seller</span><span class="stat-label">status on Etsy</span></li>
+        </ul>
+        <p class="maker-note" data-first-shop>Figures for AntarmadaArtPrints on Etsy, as of November 2026. They belong to the first shop, not to Artelm.</p>
+        <p class="maker-links" data-first-shop><a href="https://antarmada.com/" target="_blank" rel="noopener">antarmada.com</a><a href="https://www.etsy.com/shop/AntarmadaArtPrints" target="_blank" rel="noopener">AntarmadaArtPrints on Etsy</a></p>
+        <!-- FIRST-SHOP:END -->
+        <p data-first-shop-alt hidden>AK has sold canvas wall art on Etsy through a first Etsy canvas shop, open since 2023.</p>
+        <p>The same made-to-order process and print quality standards carry into Artelm. Artelm is the edited line: nature only, for US homes only.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="collection" id="collection" aria-labelledby="collection-title">
+    <div class="wrap wide">
+      <div class="section-head">
+        <span class="eyebrow">What we list</span>
+        <h2 id="collection-title">An edited collection of calm nature</h2>
+        <hr class="rule">
+        <p class="measure">The collection centres on greens, water blues and earth tones: forests and mountain lakes, wildflower meadows and florals, coast and water, birds, soft abstract landscapes and farmhouse scenes. As of December 12, 2026 the Etsy shop lists 19 pieces in five sections.</p>
+      </div>
+      <ul class="sections">
+        <li><h3>Panoramic Wall Art</h3><p>Mountain Meadow, Moody River, Prairie Farmhouse, Snowy Mountain, Wildflower Field, Neutral Clouds, Ocean Wave</p></li>
+        <li><h3>Landscape Wall Art</h3><p>Misty Lake, Sunrise Lake, Pine Forest, Abstract Landscape</p></li>
+        <li><h3>Coastal Wall Art</h3><p>Marsh Clouds, Beach Dunes, White Egret</p></li>
+        <li><h3>Floral &amp; Botanical</h3><p>Poppy Field, Wildflower Meadow, Vintage Floral</p></li>
+        <li><h3>Farmhouse &amp; Western</h3><p>Red Barn, Longhorn Cattle</p></li>
+      </ul>
+
+      <h3 class="pieces-title" id="pieces">Eight pieces to start with</h3>
+      <ul class="piece-grid">
+        <li class="piece">
+          <a href="https://www.etsy.com/shop/ArtElmStudio" target="_blank" rel="noopener">
+            <picture><source type="image/webp" srcset="/assets/img/piece-snowy-mountain-400.webp 400w, /assets/img/piece-snowy-mountain-640.webp 640w, /assets/img/piece-snowy-mountain-800.webp 800w" sizes="(min-width: 1440px) 400px, (min-width: 960px) 29vw, 46vw"><img src="/assets/img/piece-snowy-mountain-640.jpg" srcset="/assets/img/piece-snowy-mountain-400.jpg 400w, /assets/img/piece-snowy-mountain-640.jpg 640w, /assets/img/piece-snowy-mountain-800.jpg 800w" sizes="(min-width: 1440px) 400px, (min-width: 960px) 29vw, 46vw" width="800" height="800" loading="lazy" decoding="async" alt="Snowy Mountain panoramic canvas in a natural oak floating frame: a snow-capped peak above misty pine valleys, hung over a brown leather sofa with plaid pillows and a sheepskin throw."></picture>
+            <span class="shape">Panoramic 3:1</span><h4>Snowy Mountain</h4>
+            <span class="section">Panoramic Wall Art</span>
+            <span class="go">See it on Etsy</span>
+          </a>
+        </li>
+        <li class="piece">
+          <a href="https://www.etsy.com/shop/ArtElmStudio" target="_blank" rel="noopener">
+            <picture><source type="image/webp" srcset="/assets/img/piece-wildflower-field-400.webp 400w, /assets/img/piece-wildflower-field-640.webp 640w, /assets/img/piece-wildflower-field-800.webp 800w" sizes="(min-width: 1440px) 400px, (min-width: 960px) 29vw, 46vw"><img src="/assets/img/piece-wildflower-field-640.jpg" srcset="/assets/img/piece-wildflower-field-400.jpg 400w, /assets/img/piece-wildflower-field-640.jpg 640w, /assets/img/piece-wildflower-field-800.jpg 800w" sizes="(min-width: 1440px) 400px, (min-width: 960px) 29vw, 46vw" width="800" height="800" loading="lazy" decoding="async" alt="Wildflower Field panoramic canvas in a natural oak floating frame: a meadow of pink and white wildflowers at first light, above a white slipcovered sofa against white wainscoting."></picture>
+            <span class="shape">Panoramic 3:1</span><h4>Wildflower Field</h4>
+            <span class="section">Panoramic Wall Art</span>
+            <span class="go">See it on Etsy</span>
+          </a>
+        </li>
+        <li class="piece">
+          <a href="https://www.etsy.com/shop/ArtElmStudio" target="_blank" rel="noopener">
+            <picture><source type="image/webp" srcset="/assets/img/piece-pine-forest-400.webp 400w, /assets/img/piece-pine-forest-640.webp 640w, /assets/img/piece-pine-forest-800.webp 800w" sizes="(min-width: 1440px) 400px, (min-width: 960px) 29vw, 46vw"><img src="/assets/img/piece-pine-forest-640.jpg" srcset="/assets/img/piece-pine-forest-400.jpg 400w, /assets/img/piece-pine-forest-640.jpg 640w, /assets/img/piece-pine-forest-800.jpg 800w" sizes="(min-width: 1440px) 400px, (min-width: 960px) 29vw, 46vw" width="800" height="800" loading="lazy" decoding="async" alt="Pine Forest vertical canvas in a walnut floating frame: tall pines in soft morning light, on a sage green wall above a wooden bench."></picture>
+            <span class="shape">Vertical 2:3</span><h4>Pine Forest</h4>
+            <span class="section">Landscape Wall Art</span>
+            <span class="go">See it on Etsy</span>
+          </a>
+        </li>
+        <li class="piece">
+          <a href="https://www.etsy.com/shop/ArtElmStudio" target="_blank" rel="noopener">
+            <picture><source type="image/webp" srcset="/assets/img/piece-beach-dunes-400.webp 400w, /assets/img/piece-beach-dunes-640.webp 640w, /assets/img/piece-beach-dunes-800.webp 800w" sizes="(min-width: 1440px) 400px, (min-width: 960px) 29vw, 46vw"><img src="/assets/img/piece-beach-dunes-640.jpg" srcset="/assets/img/piece-beach-dunes-400.jpg 400w, /assets/img/piece-beach-dunes-640.jpg 640w, /assets/img/piece-beach-dunes-800.jpg 800w" sizes="(min-width: 1440px) 400px, (min-width: 960px) 29vw, 46vw" width="800" height="800" loading="lazy" decoding="async" alt="Beach Dunes canvas in a natural oak floating frame: grassy dunes curving along a blue sea, above a rattan daybed and a low wooden table."></picture>
+            <span class="shape">Horizontal 3:2</span><h4>Beach Dunes</h4>
+            <span class="section">Coastal Wall Art</span>
+            <span class="go">See it on Etsy</span>
+          </a>
+        </li>
+        <li class="piece">
+          <a href="https://www.etsy.com/shop/ArtElmStudio" target="_blank" rel="noopener">
+            <picture><source type="image/webp" srcset="/assets/img/piece-white-egret-400.webp 400w, /assets/img/piece-white-egret-640.webp 640w, /assets/img/piece-white-egret-800.webp 800w" sizes="(min-width: 1440px) 400px, (min-width: 960px) 29vw, 46vw"><img src="/assets/img/piece-white-egret-640.jpg" srcset="/assets/img/piece-white-egret-400.jpg 400w, /assets/img/piece-white-egret-640.jpg 640w, /assets/img/piece-white-egret-800.jpg 800w" sizes="(min-width: 1440px) 400px, (min-width: 960px) 29vw, 46vw" width="800" height="800" loading="lazy" decoding="async" alt="White Egret vertical canvas in a natural oak floating frame: a white egret standing among reeds in still green water, on a white hallway wall."></picture>
+            <span class="shape">Vertical 4:5</span><h4>White Egret</h4>
+            <span class="section">Coastal Wall Art</span>
+            <span class="go">See it on Etsy</span>
+          </a>
+        </li>
+        <li class="piece">
+          <a href="https://www.etsy.com/shop/ArtElmStudio" target="_blank" rel="noopener">
+            <picture><source type="image/webp" srcset="/assets/img/piece-poppy-field-400.webp 400w, /assets/img/piece-poppy-field-640.webp 640w, /assets/img/piece-poppy-field-800.webp 800w" sizes="(min-width: 1440px) 400px, (min-width: 960px) 29vw, 46vw"><img src="/assets/img/piece-poppy-field-640.jpg" srcset="/assets/img/piece-poppy-field-400.jpg 400w, /assets/img/piece-poppy-field-640.jpg 640w, /assets/img/piece-poppy-field-800.jpg 800w" sizes="(min-width: 1440px) 400px, (min-width: 960px) 29vw, 46vw" width="800" height="800" loading="lazy" decoding="async" alt="Poppy Field canvas in a natural oak floating frame: red poppies under a soft peach and blue sky, above a wooden console with a bowl of oranges and ceramic jugs."></picture>
+            <span class="shape">Horizontal 3:2</span><h4>Poppy Field</h4>
+            <span class="section">Floral &amp; Botanical</span>
+            <span class="go">See it on Etsy</span>
+          </a>
+        </li>
+        <li class="piece">
+          <a href="https://www.etsy.com/shop/ArtElmStudio" target="_blank" rel="noopener">
+            <picture><source type="image/webp" srcset="/assets/img/piece-vintage-floral-400.webp 400w, /assets/img/piece-vintage-floral-640.webp 640w, /assets/img/piece-vintage-floral-800.webp 800w" sizes="(min-width: 1440px) 400px, (min-width: 960px) 29vw, 46vw"><img src="/assets/img/piece-vintage-floral-640.jpg" srcset="/assets/img/piece-vintage-floral-400.jpg 400w, /assets/img/piece-vintage-floral-640.jpg 640w, /assets/img/piece-vintage-floral-800.jpg 800w" sizes="(min-width: 1440px) 400px, (min-width: 960px) 29vw, 46vw" width="800" height="800" loading="lazy" decoding="async" alt="Vintage Floral vertical canvas in a black floating frame: a bouquet of roses in a grey pitcher against a dark background, on a terracotta wall beside a green velvet armchair and a brass floor lamp."></picture>
+            <span class="shape">Vertical 3:4</span><h4>Vintage Floral</h4>
+            <span class="section">Floral &amp; Botanical</span>
+            <span class="go">See it on Etsy</span>
+          </a>
+        </li>
+        <li class="piece">
+          <a href="https://www.etsy.com/shop/ArtElmStudio" target="_blank" rel="noopener">
+            <picture><source type="image/webp" srcset="/assets/img/piece-red-barn-400.webp 400w, /assets/img/piece-red-barn-640.webp 640w, /assets/img/piece-red-barn-800.webp 800w" sizes="(min-width: 1440px) 400px, (min-width: 960px) 29vw, 46vw"><img src="/assets/img/piece-red-barn-640.jpg" srcset="/assets/img/piece-red-barn-400.jpg 400w, /assets/img/piece-red-barn-640.jpg 640w, /assets/img/piece-red-barn-800.jpg 800w" sizes="(min-width: 1440px) 400px, (min-width: 960px) 29vw, 46vw" width="800" height="800" loading="lazy" decoding="async" alt="Red Barn canvas in a walnut floating frame: a red barn in a golden field under evening clouds, above a cream sofa, with wooden ceiling beams and a patterned rug."></picture>
+            <span class="shape">Horizontal 3:2</span><h4>Red Barn</h4>
+            <span class="section">Farmhouse &amp; Western</span>
+            <span class="go">See it on Etsy</span>
+          </a>
+        </li>
+        <li class="piece-more">
+          <p>Every piece, with its sizes, finishes and prices, is on Etsy.</p>
+          <a class="btn" href="https://www.etsy.com/shop/ArtElmStudio" target="_blank" rel="noopener">See every piece</a>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="make" id="finishes" aria-labelledby="make-title">
+    <div class="wrap">
+      <span class="eyebrow">Materials and finishes</span>
+      <h2 id="make-title">Two finishes, nine ways to hang it</h2>
+      <hr class="rule">
+      <div class="finishes-intro">
+        <div class="finish-type">
+          <h3>Floating frame canvas</h3>
+          <p>The canvas sits inside a solid wood frame with a small gap all around, so the art appears to float. No glass or acrylic covers the canvas.</p>
+          <p>Frame colors: Black, Walnut, Natural Oak, Gold, Espresso, White and Silver.</p>
+        </div>
+        <div class="finish-type">
+          <h3>Stretched canvas</h3>
+          <p>The canvas alone, wrapped around solid wood stretcher bars, with no frame. Choose 0.75 inch slim, which sits close to the wall, or 1.5 inch deep gallery edge, which has more presence.</p>
+          <p>Mirrored edges repeat the image’s outer part on the sides, so the front stays whole.</p>
+        </div>
+      </div>
+
+      <ul class="finish-grid" aria-label="The nine finishes">
+        <li><picture><source type="image/webp" srcset="/assets/img/finish-slim-360.webp 360w, /assets/img/finish-slim-640.webp 640w" sizes="(min-width: 1180px) 340px, 30vw"><img src="/assets/img/finish-slim-360.jpg" srcset="/assets/img/finish-slim-360.jpg 360w, /assets/img/finish-slim-640.jpg 640w" sizes="(min-width: 1180px) 340px, 30vw" width="360" height="252" loading="lazy" decoding="async" alt="Corner of a 0.75 inch slim stretched canvas, the print wrapping around the edge."></picture><span class="name">0.75″ Stretched</span><span class="sub">Slim canvas edge</span></li>
+        <li><picture><source type="image/webp" srcset="/assets/img/finish-deep-360.webp 360w, /assets/img/finish-deep-640.webp 640w" sizes="(min-width: 1180px) 340px, 30vw"><img src="/assets/img/finish-deep-360.jpg" srcset="/assets/img/finish-deep-360.jpg 360w, /assets/img/finish-deep-640.jpg 640w" sizes="(min-width: 1180px) 340px, 30vw" width="360" height="252" loading="lazy" decoding="async" alt="Corner of a 1.5 inch deep stretched canvas with a deeper gallery edge."></picture><span class="name">1.5″ Stretched</span><span class="sub">Deep gallery edge</span></li>
+        <li><picture><source type="image/webp" srcset="/assets/img/finish-black-360.webp 360w, /assets/img/finish-black-640.webp 640w" sizes="(min-width: 1180px) 340px, 30vw"><img src="/assets/img/finish-black-360.jpg" srcset="/assets/img/finish-black-360.jpg 360w, /assets/img/finish-black-640.jpg 640w" sizes="(min-width: 1180px) 340px, 30vw" width="360" height="252" loading="lazy" decoding="async" alt="Corner of a canvas in a black floating frame."></picture><span class="name">Black</span><span class="sub">Floating frame</span></li>
+        <li><picture><source type="image/webp" srcset="/assets/img/finish-walnut-360.webp 360w, /assets/img/finish-walnut-640.webp 640w" sizes="(min-width: 1180px) 340px, 30vw"><img src="/assets/img/finish-walnut-360.jpg" srcset="/assets/img/finish-walnut-360.jpg 360w, /assets/img/finish-walnut-640.jpg 640w" sizes="(min-width: 1180px) 340px, 30vw" width="360" height="252" loading="lazy" decoding="async" alt="Corner of a canvas in a walnut floating frame."></picture><span class="name">Walnut</span><span class="sub">Floating frame</span></li>
+        <li><picture><source type="image/webp" srcset="/assets/img/finish-natural-oak-360.webp 360w, /assets/img/finish-natural-oak-640.webp 640w" sizes="(min-width: 1180px) 340px, 30vw"><img src="/assets/img/finish-natural-oak-360.jpg" srcset="/assets/img/finish-natural-oak-360.jpg 360w, /assets/img/finish-natural-oak-640.jpg 640w" sizes="(min-width: 1180px) 340px, 30vw" width="360" height="252" loading="lazy" decoding="async" alt="Corner of a canvas in a natural oak floating frame."></picture><span class="name">Natural Oak</span><span class="sub">Floating frame</span></li>
+        <li><picture><source type="image/webp" srcset="/assets/img/finish-gold-360.webp 360w, /assets/img/finish-gold-640.webp 640w" sizes="(min-width: 1180px) 340px, 30vw"><img src="/assets/img/finish-gold-360.jpg" srcset="/assets/img/finish-gold-360.jpg 360w, /assets/img/finish-gold-640.jpg 640w" sizes="(min-width: 1180px) 340px, 30vw" width="360" height="252" loading="lazy" decoding="async" alt="Corner of a canvas in a gold floating frame."></picture><span class="name">Gold</span><span class="sub">Floating frame</span></li>
+        <li><picture><source type="image/webp" srcset="/assets/img/finish-espresso-360.webp 360w, /assets/img/finish-espresso-640.webp 640w" sizes="(min-width: 1180px) 340px, 30vw"><img src="/assets/img/finish-espresso-360.jpg" srcset="/assets/img/finish-espresso-360.jpg 360w, /assets/img/finish-espresso-640.jpg 640w" sizes="(min-width: 1180px) 340px, 30vw" width="360" height="252" loading="lazy" decoding="async" alt="Corner of a canvas in an espresso floating frame."></picture><span class="name">Espresso</span><span class="sub">Floating frame</span></li>
+        <li><picture><source type="image/webp" srcset="/assets/img/finish-white-360.webp 360w, /assets/img/finish-white-640.webp 640w" sizes="(min-width: 1180px) 340px, 30vw"><img src="/assets/img/finish-white-360.jpg" srcset="/assets/img/finish-white-360.jpg 360w, /assets/img/finish-white-640.jpg 640w" sizes="(min-width: 1180px) 340px, 30vw" width="360" height="252" loading="lazy" decoding="async" alt="Corner of a canvas in a white floating frame."></picture><span class="name">White</span><span class="sub">Floating frame</span></li>
+        <li><picture><source type="image/webp" srcset="/assets/img/finish-silver-360.webp 360w, /assets/img/finish-silver-640.webp 640w" sizes="(min-width: 1180px) 340px, 30vw"><img src="/assets/img/finish-silver-360.jpg" srcset="/assets/img/finish-silver-360.jpg 360w, /assets/img/finish-silver-640.jpg 640w" sizes="(min-width: 1180px) 340px, 30vw" width="360" height="252" loading="lazy" decoding="async" alt="Corner of a canvas in a silver floating frame."></picture><span class="name">Silver</span><span class="sub">Floating frame</span></li>
+      </ul>
+
+      <ul class="shapes">
+        <li><strong>Singles</strong>Vertical and horizontal pieces for above the bed, above the sofa, the dining room and the entry.</li>
+        <li><strong>Panoramics</strong>Long, wide pieces in 3:1 and 2:1 shapes, made for long walls and wide furniture. The 3:1 sizes run from 30 × 10 to 72 × 24 inches.</li>
+      </ul>
+      <p class="size-note">Every listing shows its exact sizes in inches. Measure your wall and go by the listed dimensions; if you are unsure, message us the width of your wall and furniture, and we will suggest a size.</p>
+    </div>
+  </section>
+
+  <section class="band" id="ordering" aria-labelledby="ordering-title">
+    <div class="wrap">
+      <span class="eyebrow">How ordering works</span>
+      <h2 id="ordering-title">Made for you, then delivered free in the US</h2>
+      <hr class="rule">
+      <ol class="steps">
+        <li>
+          <h3>Choose on Etsy</h3>
+          <p>Choose your size and finish from the menus on the listing, and check out through Etsy.</p>
+        </li>
+        <li>
+          <h3>Made to order</h3>
+          <p>Nothing is printed until you order. Each piece is made to order, which usually takes 3 to 5 business days. Printed in the USA.</p>
+        </li>
+        <li>
+          <h3>Free US delivery</h3>
+          <p>Delivery usually takes 3 to 6 business days after it ships, and it is free within the United States, for every size and finish. We ship to US addresses only, from within the US, so there are no tariffs or import fees. Tracking reaches you through Etsy as soon as it ships.</p>
+          <p>These are estimates, not guarantees, so if you need your piece by a certain date, message us before you order.</p>
+        </li>
+        <li>
+          <h3>If it arrives damaged</h3>
+          <p>If your order arrives damaged, defective or wrong, we replace it free of charge. Message us on Etsy within 14 days of delivery with photos of the problem, the whole piece and the box, and please keep the box and packing until it is resolved.</p>
+        </li>
+        <li>
+          <h3>Cancellation</h3>
+          <p>You can cancel within 12 hours of purchase: send us a message on Etsy or a cancellation request in that time. After 12 hours your piece goes into production, so it cannot be cancelled.</p>
+        </li>
+        <li>
+          <h3>Returns</h3>
+          <p>Because each piece is made to order for you, we cannot accept returns or exchanges. If you are unsure about a size, frame color or depth, message us before you order and we will help you choose.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="faq" id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <span class="eyebrow">Questions</span>
+      <h2 id="faq-title">Questions buyers ask</h2>
+      <hr class="rule">
+      <div class="faq-list">
+        <div class="faq-item"><h3>What is Artelm?</h3><p>Artelm is a premium canvas wall art brand of calm, nature-inspired scenes for US homes, launched in 2026 and sold through the ArtElmStudio shop on Etsy. Each piece is printed to order on museum grade canvas in the USA and delivered free to US addresses.</p></div>
+        <div class="faq-item"><h3>Who is behind Artelm?</h3><p data-first-shop>Artelm is the second canvas studio from its founder, AK, who has sold canvas wall art on Etsy since 2023. The first shop is AntarmadaArtPrints, with the website antarmada.com; as of November 2026 it had over 8,400 sales, a 4.8-star average from about 1,800 reviews, and Etsy Star Seller status. Artelm carries the same made-to-order process and print quality standards into an edited line: nature only, for US homes only.</p><p data-first-shop-alt hidden>Artelm is the second canvas studio from its founder, AK, who has run a first Etsy canvas shop, open since 2023. Artelm carries the same made-to-order process and print quality standards into an edited line: nature only, for US homes only.</p></div>
+        <div class="faq-item"><h3>What exactly will I receive, and what makes it premium?</h3><p>You receive a museum grade canvas print of our own design, made to order in the USA and ready to hang. It is printed with archival inks on thick, premium archival canvas over solid wood stretcher bars. You choose the finish: a stretched canvas, or a canvas set in a solid wood floating frame. Nothing is printed until you order, so your piece is made for you.</p></div>
+        <div class="faq-item"><h3>What is the difference between stretched and floating frame canvas?</h3><p>A stretched canvas is the canvas alone, wrapped around solid wood bars, with no frame. It comes in two depths: 0.75 inch slim, which sits close to the wall, and 1.5 inch deep gallery edge, which has more presence. A floating frame canvas sits inside a solid wood frame with a small gap around it, so the art appears to float. Frame colors are Black, Walnut, Natural Oak, Gold, Espresso, White and Silver.</p></div>
+        <div class="faq-item"><h3>Which size should I choose?</h3><p>Choose art about two-thirds the width of the sofa, bed or console below it: for example, a 72 inch sofa suits a piece about 48 inches wide. Measure your wall before you order and check the exact dimensions in the listing. If you are unsure, message us the width of your wall and furniture, and we will suggest a size.</p></div>
+        <div class="faq-item"><h3>Does it arrive ready to hang?</h3><p>Yes, each piece arrives ready to hang, as a stretched canvas or in a floating frame. Use a nail or picture hook rated for the weight of the piece and suited to your wall.</p></div>
+        <div class="faq-item"><h3>How long does delivery take, and what does it cost?</h3><p>Delivery is free within the United States for every size and finish, and it usually takes 3 to 6 business days after the piece ships. Each piece is made to order first, which usually takes 3 to 5 business days. We ship to US addresses only, from within the US, so there are no tariffs or import fees. Tracking reaches you through Etsy as soon as it ships. These are estimates, not guarantees, so if you need your piece by a certain date, message us before you order.</p></div>
+        <div class="faq-item"><h3>What if my order arrives damaged?</h3><p>If your order arrives damaged, defective or wrong, we replace it free of charge. Message us on Etsy within 14 days of delivery with photos of the problem, the whole piece and the box, and please keep the box and packing until it is resolved. As soon as we have your photos, we arrange your replacement and keep you updated.</p></div>
+        <div class="faq-item"><h3>Can I cancel, return or exchange my order?</h3><p>You can cancel within 12 hours of purchase, but because each piece is made to order for you, we cannot accept returns or exchanges. To cancel, send us a message on Etsy or a cancellation request in that time; after 12 hours your piece goes into production, so it cannot be cancelled. If you are unsure about a size, frame color or depth, message us before you order and we will help you choose. If your piece arrives damaged, defective or wrong, we replace it free of charge.</p></div>
+        <div class="faq-item"><h3>Do you make custom sizes or custom orders?</h3><p>Custom sizes and orders start with a message on Etsy: tell us the size, finish or piece you have in mind. It helps to include your wall width, the furniture below it and the room. We will tell you what is possible in canvas, confirm the details and price with you, and explain how to order it. Nothing is made until you have agreed.</p></div>
+        <div class="faq-item"><h3>Will the colors match my screen, and how do I care for it?</h3><p>Colors will be very close, but not always identical. Every screen shows color a little differently, and the light in your room changes how any art looks. If an exact shade matters, message us before you order. To care for your canvas, dust it gently with a soft, dry cloth. Do not use water or sprays on the surface, and hang it out of strong direct sunlight and away from heat vents and damp rooms.</p></div>
+        <div class="faq-item"><h3>Is this a hand-painted original?</h3><p>No, each piece is a print of a design we created for Artelm, not a hand-painted original. It is printed to order on museum grade canvas with archival inks, which gives it the depth and texture of canvas art. Our design process may include AI-assisted tools alongside our own design work. We say this plainly so you know exactly what you are buying.</p></div>
+        <div class="faq-item"><h3>Where can I buy Artelm?</h3><p>Artelm pieces are sold through the ArtElmStudio shop on Etsy, where each listing shows its sizes, finishes and prices. Questions are welcome through Etsy Messages or by email to hello@artelm.com.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="closing" id="contact" aria-labelledby="closing-title">
+    <div class="wrap center">
+      <span class="eyebrow">Find your piece</span>
+      <h2 id="closing-title">Calm nature for the wall you live with</h2>
+      <hr class="rule">
+      <p>Every piece is on Etsy with its sizes, finishes and prices. Unsure about a size or a frame color? Ask before you order; we read and answer every message.</p>
+      <div class="actions">
+        <a class="btn btn-lg" href="https://www.etsy.com/shop/ArtElmStudio" target="_blank" rel="noopener">Shop Artelm on Etsy</a>
+      </div>
+      <p class="email-line">Or email <a href="mailto:hello@artelm.com">hello@artelm.com</a></p>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap wide">
+    <a class="brand" href="/" aria-label="Artelm, home">
+      <img src="/assets/img/mark-ivory-96.png" width="32" height="32" alt="" loading="lazy">
+      <span class="wordmark">ARTELM</span>
+    </a>
+    <p class="foot-note">© 2026 Artelm · <a href="https://www.etsy.com/shop/ArtElmStudio" target="_blank" rel="noopener">ArtElmStudio on Etsy</a> · <a href="mailto:hello@artelm.com">hello@artelm.com</a></p>
+  </div>
+</footer>
+
+<script>
+  /* Applies SHOW_FIRST_SHOP = false: removes the named first-shop text, shows the unnamed
+     wording, drops the founder's affiliation from the JSON-LD and rebuilds the FAQ JSON-LD
+     from the visible FAQ so the two still match word for word. */
+  (function () {
+    if (typeof SHOW_FIRST_SHOP === "undefined" || SHOW_FIRST_SHOP) return;
+    document.querySelectorAll("[data-first-shop]").forEach(function (el) { el.remove(); });
+    document.querySelectorAll("[data-first-shop-alt]").forEach(function (el) { el.hidden = false; });
+    var org = document.getElementById("org-jsonld");
+    var data = JSON.parse(org.textContent);
+    data["@graph"].forEach(function (node) {
+      if (node.founder) { delete node.founder.affiliation; delete node.founder.sameAs; }
+    });
+    org.textContent = JSON.stringify(data, null, 2);
+    var items = Array.prototype.map.call(document.querySelectorAll("#faq .faq-item"), function (item) {
+      var answer = Array.prototype.filter.call(item.querySelectorAll("p"), function (p) { return !p.hidden; })
+        .map(function (p) { return p.textContent.trim(); }).join(" ");
+      return {"@type": "Question", "name": item.querySelector("h3").textContent.trim(),
+              "acceptedAnswer": {"@type": "Answer", "text": answer}};
+    });
+    document.getElementById("faq-jsonld").textContent =
+      JSON.stringify({"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": items}, null, 2);
+  })();
+</script>
+</body>
+</html>
