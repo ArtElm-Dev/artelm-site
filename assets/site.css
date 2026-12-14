@@ -268,3 +268,23 @@ h3{font-size:1.6rem}
 .group-head a{font-weight:600}
 .foot-links{margin:0;flex-basis:100%;order:3;font-size:1rem;opacity:.92}
 .more-note{margin:-.6rem 0 0;color:var(--muted);font-style:italic}
+
+/* Collection navigation and scale study. Sofa width is the reference 72 inches. */
+.listing .buyer-question{font-size:clamp(1.5rem,2.4vw,2rem);margin:0 0 .45em}
+.jump{display:flex;flex-wrap:wrap;gap:.4rem 1.4rem;margin-top:1.2rem;font-size:1.15rem}
+.jump a{padding:.35rem 0}
+[id^=g-],#sofa{scroll-margin-top:2rem}
+.comparison{margin-top:3rem;padding:clamp(1rem,3vw,2.5rem);background:var(--ivory)}
+.comparison h2{margin:.45em 0;font-size:clamp(2rem,3.6vw,3rem)}
+.comparison p{max-width:72ch;margin:1.2rem 0 .6rem}
+.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.5rem;margin:1.6rem 0}
+.pair figure{margin:0;text-align:center}
+.pair figcaption{margin-top:.6rem;font-size:1.16rem}
+.wall{background:linear-gradient(110deg,#f0eadd,#dfd6c7);padding:0 10% 5%;aspect-ratio:1.5;display:flex;flex-direction:column;align-items:center;justify-content:end}
+.wall img{aspect-ratio:3/1;object-fit:cover;box-shadow:0 4px 8px #41392c33;margin-bottom:9%}
+.span-48{width:66.6667%}.span-60{width:83.3333%}
+.sofa{background:#b9ac98;width:100%;aspect-ratio:3.7;display:flex;padding:0 7% 5%;gap:1px;border-radius:4% 4% 2% 2% / 15%;position:relative;box-shadow:0 6px 5px #47382126}
+.sofa i{flex:1;background:linear-gradient(#f9f3e7,#e2dacb 70%,#c5b59e 71%,#f2ebde 73%,#d7cbb9);border-radius:6% 6% 3% 3% / 15%}
+.sofa:before,.sofa:after{content:"";position:absolute;width:8%;height:62%;bottom:0;border-radius:18% 18% 4% 4%;background:linear-gradient(#f5eee0,#d6cab5)}
+.sofa:before{left:0}.sofa:after{right:0}
+@media(max-width:760px){.pair{grid-template-columns:1fr}.jump{gap:.2rem 1rem}.pair figcaption{font-size:1.08rem}}
