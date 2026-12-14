@@ -1,2 +1,4 @@
 https://artelm-site.pages.dev/*
   X-Robots-Tag: noindex
+/*
+  Cache-Control: public, max-age=0, must-revalidate, no-transform
